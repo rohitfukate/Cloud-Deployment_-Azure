@@ -1,0 +1,14 @@
+## ☁️ Cloud Deployment (Azure)
+
+The backend of this application is deployed on **Microsoft Azure**.
+
+### Infrastructure
+- Backend: Azure App Service (Linux, Python)
+- Database: Azure PostgreSQL Flexible Server
+- App Server: Gunicorn
+- Frontend: Vercel (Next.js)
+
+### Architecture
+User → Frontend → Azure App Service (Django REST API) → Azure PostgreSQL
+
+This setup demonstrates real-world, production-ready Azure cloud deployment.
